@@ -2,13 +2,13 @@
 
 This repository contains two Python research components for financial news sentiment classification.
 
-## Main classification experiments
+## Main classification experiments by Hu Qiyue
 
 `assignment/` contains data processing, feature extraction, model training, evaluation, and plotting modules for Twitter Financial News Sentiment and Financial PhraseBank. It compares Multinomial Naive Bayes, logistic regression, and linear SVM with TF-IDF word unigrams, word unigrams plus bigrams, and character n-grams. Development Macro-F1 determines model selection.
 
 The package separates dataset pipelines, model definitions, and reporting. Its original dependency pins are preserved in `assignment/requirements.txt`.
 
-## Mixed earnings experiments
+## Mixed earnings experiments  by Mu Kaiyuan
 
 `mixed_earnings/` contains `run_experiment.py` and `plot_results.py`, copied from the member 2 mixed earnings experiment. The experiment examines sentiment predictions for earnings headlines containing mixed signals, including changes in clause order and controlled wording. It compares unigram and unigram-plus-bigram logistic regression models. These models use their own feature settings, which differ from the main classification experiment.
 
