@@ -1,0 +1,13 @@
+{
+  "dataset": "Financial PhraseBank v1.0",
+  "source": "takala/financial_phrasebank",
+  "license": "CC BY-NC-SA 3.0",
+  "split": "stratified 70% train / 15% dev / 15% test, per tier",
+  "random_state": 42,
+  "models_total": 36,
+  "note": "The four agreement configurations overlap and are evaluated separately; scores must not be read as independent samples. All nine candidates are kept per tier.",
+  "python_version": "3.13.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "pandas_version": "2.3.3",
+  "scikit_learn_version": "1.9.1"
+}

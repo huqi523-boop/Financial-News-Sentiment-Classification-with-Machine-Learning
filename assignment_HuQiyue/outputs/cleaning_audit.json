@@ -1,0 +1,9 @@
+{
+  "total_rows": 11928,
+  "rows_containing_url_before_cleaning": 5609,
+  "rows_containing_url_after_cleaning": 0,
+  "top_bigram_before_cleaning": "https co",
+  "top_bigram_before_count": 6377,
+  "top_bigram_after_cleaning": "stock marketscreener",
+  "top_bigram_after_count": 394
+}

@@ -1,0 +1,115 @@
+{
+  "dataset": "zeroshot/twitter-financial-news-sentiment",
+  "random_state": 42,
+  "official_train_rows": 9540,
+  "official_validation_rows": 2388,
+  "models_trained": 9,
+  "trained_by": "pipeline twitter train (all nine fitted on the full train set)",
+  "best_on_dev": "word_1_2__logistic_regression",
+  "note": "Every model is evaluated identically; rank by macro_f1 and state which candidate you report.",
+  "models": {
+    "char_3_5__linear_svm": {
+      "accuracy": 0.8249581239530989,
+      "macro_f1": 0.7638492972962991,
+      "weighted_f1": 0.8249994495308339,
+      "macro_f1_rank": 2,
+      "bearish_f1": 0.6760961810466761,
+      "bullish_f1": 0.728051391862955,
+      "neutral_f1": 0.8874003189792663,
+      "dev_macro_f1": 0.7380506684417338,
+      "fit_seconds_full_train": 0.8755
+    },
+    "char_3_5__logistic_regression": {
+      "accuracy": 0.7994137353433836,
+      "macro_f1": 0.7411252369427697,
+      "weighted_f1": 0.8049886921812895,
+      "macro_f1_rank": 5,
+      "bearish_f1": 0.6372795969773299,
+      "bullish_f1": 0.7173689619732785,
+      "neutral_f1": 0.8687271518777002,
+      "dev_macro_f1": 0.7299880400103197,
+      "fit_seconds_full_train": 1.5932
+    },
+    "char_3_5__multinomial_nb": {
+      "accuracy": 0.7512562814070352,
+      "macro_f1": 0.5731206871059271,
+      "weighted_f1": 0.7091018845075526,
+      "macro_f1_rank": 7,
+      "bearish_f1": 0.37155963302752293,
+      "bullish_f1": 0.5006915629322268,
+      "neutral_f1": 0.8471108653580315,
+      "dev_macro_f1": 0.5333428498116648,
+      "fit_seconds_full_train": 0.6264
+    },
+    "word_1_1__linear_svm": {
+      "accuracy": 0.8153266331658291,
+      "macro_f1": 0.7537418115372798,
+      "weighted_f1": 0.8156877560971098,
+      "macro_f1_rank": 3,
+      "bearish_f1": 0.6705035971223021,
+      "bullish_f1": 0.7111574556830031,
+      "neutral_f1": 0.8795643818065343,
+      "dev_macro_f1": 0.7216984537000172,
+      "fit_seconds_full_train": 0.1298
+    },
+    "word_1_1__logistic_regression": {
+      "accuracy": 0.7985762144053601,
+      "macro_f1": 0.7395839906348508,
+      "weighted_f1": 0.8040637245024997,
+      "macro_f1_rank": 6,
+      "bearish_f1": 0.6383526383526383,
+      "bullish_f1": 0.7115577889447237,
+      "neutral_f1": 0.8688415446071904,
+      "dev_macro_f1": 0.7262864866808085,
+      "fit_seconds_full_train": 0.3554
+    },
+    "word_1_1__multinomial_nb": {
+      "accuracy": 0.7466499162479062,
+      "macro_f1": 0.550869493322209,
+      "weighted_f1": 0.6979740769745093,
+      "macro_f1_rank": 9,
+      "bearish_f1": 0.3069544364508393,
+      "bullish_f1": 0.5014164305949008,
+      "neutral_f1": 0.844237612920887,
+      "dev_macro_f1": 0.5438325895345932,
+      "fit_seconds_full_train": 0.1002
+    },
+    "word_1_2__linear_svm": {
+      "accuracy": 0.8387772194304858,
+      "macro_f1": 0.7825185943719589,
+      "weighted_f1": 0.8378352479757931,
+      "macro_f1_rank": 1,
+      "bearish_f1": 0.7189349112426036,
+      "bullish_f1": 0.732484076433121,
+      "neutral_f1": 0.896136795440152,
+      "dev_macro_f1": 0.7399814845648218,
+      "fit_seconds_full_train": 0.3284
+    },
+    "word_1_2__logistic_regression": {
+      "accuracy": 0.8107202680067002,
+      "macro_f1": 0.7530736839088193,
+      "weighted_f1": 0.8145209312785066,
+      "macro_f1_rank": 4,
+      "bearish_f1": 0.6596026490066225,
+      "bullish_f1": 0.7230142566191446,
+      "neutral_f1": 0.876604146100691,
+      "dev_macro_f1": 0.7450368754470977,
+      "fit_seconds_full_train": 0.7136
+    },
+    "word_1_2__multinomial_nb": {
+      "accuracy": 0.7541876046901173,
+      "macro_f1": 0.5709758921715314,
+      "weighted_f1": 0.7085232384235433,
+      "macro_f1_rank": 8,
+      "bearish_f1": 0.352112676056338,
+      "bullish_f1": 0.5144508670520231,
+      "neutral_f1": 0.846364133406233,
+      "dev_macro_f1": 0.5598835169430877,
+      "fit_seconds_full_train": 0.2208
+    }
+  },
+  "python_version": "3.13.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "pandas_version": "2.3.3",
+  "scikit_learn_version": "1.9.1"
+}
