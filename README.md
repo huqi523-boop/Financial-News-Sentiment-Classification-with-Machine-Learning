@@ -1,4 +1,4 @@
-# Financial News Sentiment Classification with Machine Learning
+# Financial News Sentiment Classification
 
 This repository contains two Python research components for financial news sentiment classification.
 
