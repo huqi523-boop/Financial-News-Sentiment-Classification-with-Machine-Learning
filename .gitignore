@@ -9,13 +9,7 @@ __pycache__/
 *.md
 !README.md
 !readme.md
-*.csv
-*.json
+
+
 *.zip
 *.joblib
-*.png
-*.pdf
-assignment/data/raw/
-assignment/data/processed/
-assignment/outputs/
-assignment/artifacts/
