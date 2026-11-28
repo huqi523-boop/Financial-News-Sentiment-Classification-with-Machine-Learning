@@ -18,6 +18,4 @@ This component requires separately supplied inputs: `twitter_train.csv`, the ori
 
 ## Repository scope
 
-Only source code, dependency declarations, this README, and Git exclusion rules are included. Datasets, trained models, generated results, figures, Word documents, research notes, and operating instructions are excluded.
-
-The original Twitter analysis identified overlapping cleaned texts across training and test sets. Its reported evaluation should therefore be interpreted with that limitation; this upload does not rerun or revise the experiments.
+The original Twitter analysis identified overlapping cleaned texts across training and test sets. Its reported evaluation should therefore be interpreted with that limitation.
