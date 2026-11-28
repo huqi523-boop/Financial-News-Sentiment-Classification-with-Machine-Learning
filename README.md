@@ -4,9 +4,17 @@ This repository contains two Python research components for financial news senti
 
 ## Main classification experiments by Hu Qiyue
 
-`assignment/` contains data processing, feature extraction, model training, evaluation, and plotting modules for Twitter Financial News Sentiment and Financial PhraseBank. It compares Multinomial Naive Bayes, logistic regression, and linear SVM with TF-IDF word unigrams, word unigrams plus bigrams, and character n-grams. Development Macro-F1 determines model selection.
+`assignment_HuQiyue/` contains the data processing, feature extraction, model training, evaluation, and plotting modules for Twitter Financial News Sentiment and Financial PhraseBank. The experiments compare Multinomial Naive Bayes, logistic regression, and linear SVM with three TF-IDF representations: word unigrams, word unigrams plus bigrams, and character n-grams. Models are selected using development Macro-F1.
 
-The package separates dataset pipelines, model definitions, and reporting. Its original dependency pins are preserved in `assignment/requirements.txt`.
+The repository also includes experimental results. The [Twitter evaluation reports](assignment_HuQiyue/outputs/reports/) contain results for all nine classifier–feature combinations. Each model directory includes:
+
+- `classification_report.csv`: per-class precision, recall, F1-score, and support, together with accuracy and macro and weighted averages.
+- `confusion_matrix.csv`: numerical confusion matrix for the Bearish, Bullish, and Neutral classes.
+- `confusion_matrix.png`: a visualization of the confusion matrix.
+
+These reports support comparisons across models and feature representations, including analysis of class-specific performance and misclassification patterns.
+
+The package separates dataset pipelines, model definitions, and reporting. Dependency versions are specified in `assignment_HuQiyue/requirements.txt`.
 
 ## Mixed earnings experiments  by Mu Kaiyuan
 
